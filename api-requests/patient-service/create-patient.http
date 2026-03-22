@@ -1,0 +1,13 @@
+### Post request to create a new patient
+POST http://localhost:3000/patients
+Content-Type: application/json
+
+{
+    "name": "Qasim Khan",
+    "email": "qasimkhan@example.com",
+    "address": "123 low street34",
+    "dateOfBirth": "1999-06-09",
+   "registeredDate": "2022-05-23"
+}
+
+###
